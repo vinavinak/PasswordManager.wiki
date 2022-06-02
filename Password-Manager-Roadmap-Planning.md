@@ -6,7 +6,7 @@ There will be periodic Password Manager Roadmap planning sessions. These will de
     <td>Features Included</td>
   </tr>
   <tr>
-    <td>PasswordManager-V1 V1.1</td>
+    <td>PasswordManager-V1.1</td>
     <td>06/01/2022</td>
     <td>UI, automatic password generation and save the secret file</td>
   </tr>
